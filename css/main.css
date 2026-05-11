@@ -1,0 +1,515 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+     font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #fff;
+  font-size: 16px;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.wrapper {
+  width: 100%;
+  
+    background: -webkit-linear-gradient(90deg, #000000,#876868,#5392d5);/* Chrome 10-25, Safari 5.1-6 */                          background: linear-gradient(90deg, #000000,#876868,#5392d5);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */                                             
+}
+
+.container {
+    width: 1400px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 50px 0;
+}
+
+header .logo {
+    text-transform: uppercase;
+    font-size: 29px;
+    font-weight: 800;
+}
+
+header nav {
+    float: right;
+    width: 50%;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    z-index: 2;
+    position: relative;
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+header nav ul li a {
+    color: #fff;
+}
+header nav ul li.active ::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 5px;
+    background: #492727;
+    border-radius: 10px;
+}
+
+header nav ul li:not(.active):not(.btn) a:hover {
+    border-bottom: 5px solid #492727;
+}
+
+header nav ul li.btn a {
+    background: #492727;
+    padding: 9px 17px;
+    border-radius: 5px;
+}
+
+header nav ul li.btn a:hover {
+    background: #3d2424;
+    transition: all 500ms ease;
+}
+
+.hero {
+    padding-bottom: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero--info {
+    width: 530px;
+    padding-top: 70px;
+}
+
+.hero--info h2 {
+    color: #2f7998;
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.hero--info h1 {
+    font-size: 50px;
+    font-weight: 700px;
+
+}
+.hero--info p {
+    font-weight: 500;
+    line-height: 170%;
+    margin: 30px 0;
+}
+
+.hero--info .btn a {
+    background: #2f7998;
+    color: #fff;
+    border-radius: 40px;
+    padding: 15px 20px;
+    border: 0;
+    transition: all 500ms ease;
+    font-size: 20px;
+}
+
+.hero--info .btn:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.hero img {
+    position: absolute;
+}
+
+.about {
+    padding-top: 70px;
+    padding-left: 250px;
+}
+.about h3 {
+    font-weight: 700;
+    font-size: 40px;
+    color: #2f7998;
+    
+}
+
+.about h4 {
+    width: 1200px;
+}
+.about p {
+    width: 1500px;
+    padding-top: 30px;
+
+}
+
+.Portfolio {
+    padding-left: 250px;
+    padding-top: 70px;
+}
+
+.Portfolio h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #5392d5;
+}
+.teach h1{
+    padding-top: 20px;
+    font-size: 30px;
+    font-weight: 500;
+    width: 750px;
+}
+
+.wrap {
+    width: 100%;
+    background:     -webkit-linear-gradient(90deg, #000000,#000000,#000000);/* Chrome 10-25, Safari 5.1-6 */                          background: linear-gradient(90deg, #000000,#000000,#000000);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */                                             ;
+}
+
+.end {
+    padding-left: 500px;
+    
+}
+.end h2 {
+    padding-left: 150px;
+}
+
+.tir {
+    padding-top: 50px;
+    color: #000000;
+}
+
+.teaching {
+    line-height: 170%;
+}
+
+.geo h1{
+    padding-left: 250px;
+    padding-top: 15px;
+
+}
+.geo p {
+    padding-left: 250px;
+    padding-right: 250px; 
+    padding-top: 20px;
+}
+
+.teaching {
+    font-size: 18px;
+}
+
+.dir {
+    padding-top: 50px;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 170%;
+    padding-left: 250px;
+
+}
+.zvu {
+    padding-top: 50px;
+    padding-right: 250px;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.tiring {
+    padding-top: 800px;
+}
+
+.admin {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-admin a {
+    padding-left: 250px;
+    color: #fff;
+    display: inline-block;
+    font-size: 20px;
+    padding-top: 60px;
+    justify-content: space-between;
+}
+.main-admin .jj {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.main-admin .jj .nar2 {
+    padding-right: 900px;
+
+}
+
+
+
+
+.main-admin a:hover {
+   color: #492727;
+}
+
+.bb {
+    padding-left: 250px;
+    width: 70%;
+    padding-bottom: 10px;
+}
+.bb h4 {
+    padding-top: 25px;
+}
+.bb h1 {
+    padding-top: 30px
+}
+.up {
+    padding-left: 250px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    width: 80%;
+}
+
+.ff {
+    padding-left: 250px;
+    padding-top: 15px;
+    padding-bottom: 9px;
+    width: 79%;
+}
+.ff2 {
+    padding-left: 250px;
+    width: 79%;
+}
+
+.ff2 h1 {
+    padding-left: 350px;
+    font-size: 40px;
+    padding-top: 30px;
+}
+.ff2 p {
+    padding-top: 25px;
+}
+
+.ff1 {
+    padding-left: 250px;
+    width: 70%;
+
+}
+.ff1 p {
+    padding-left: 50px;
+    padding-bottom: 10px;
+}
+
+.feedback {
+    background-color: #3d2424;
+}
+.feedback h1 {
+    text-align: center;
+    padding-top: 15px;
+    font-weight: 700;
+    font-size: 35px;
+}
+.feedback h2 {
+    text-align: center;
+    font-weight: 500;
+    font-size: 30px;
+}
+.feedback form {
+    margin: 80px auto;
+    width: 600px;
+}
+.feedback form .inline {
+    display: flex; 
+}
+.feedback form .inline > div {
+    width: 50%;
+}
+.feedback form label {
+    font-size: 17px;
+}
+
+.feedback form input, 
+.feedback form textarea {
+    background: #696969;
+    border-radius: 10px;
+    border: 0.6px solid #fff;
+    display: block;
+    width: 90%;
+    padding: 15px 10px;
+    outline: none;
+    color: #fff;
+}
+.feedback form .oneline {
+    width: 96%;
+}
+.feedback form input::placeholder {
+    color: #fff;
+}
+
+.feedback form textarea {
+    resize: none;
+    height: 200px;
+}
+
+.feedback form button {
+    background: #4e3a3a;
+    border-radius: 5px;
+    border: 0;
+    float: right;
+    cursor: pointer;
+    color: #fff;
+    padding: 15px 30px;
+}
+.feedback form button:hover {
+    background: #311f1f;
+}
+
+.feedback form p {
+    color: #3d2424;
+    padding-top: 70px;
+}
+
+.img1 img {
+    width: 700px;
+    height: 500px;
+    padding-left: 150px;
+}
+
+.img2 img {
+    width: 400px;
+    padding-top: 100px;
+    height: 400px;
+    padding-left: 250px;
+}
+.img2 h1 {
+    font-weight: 700;
+    font-size: 50px;
+    text-align: center;
+}
+.img2 p {
+    padding-left: 250px;
+    width: 70%;
+    font-size: 23px;
+}
+.text_port h1 {
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 25px;
+}
+
+.dod h1 {
+    text-align: center;
+    font-weight: 800;
+}
+.dod h2 {
+    text-align: center;
+    width: 70%;
+    padding-left: 240px;
+    padding-top: 10px;
+    padding-bottom: 18px;
+}
+.dod p {
+    padding-left: 250px;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.parta {
+    padding-left: 150px;
+}
+.parta h1{
+    padding-top: 20px;
+    font-size: 35px;
+    font-weight: 700;
+}
+.parta img {
+    width: 300px;
+    height: 300px;
+}
+.parta p {
+    width: 80%;
+    font-size: 20px;
+}
+.sweq {
+    padding-left: 150px;
+}
+
+.sweq h1 {
+    text-align: center;
+    padding-right: 150px;
+    font-size: 45px;
+    padding-top: 15px;
+}
+
+.sweq h2 {
+    text-align: center;
+    padding-right: 150px;
+    font-size: 35px;
+    padding-top: 5px;
+}
+
+.sweq p {
+    padding-top: 20px;
+    font-size: 25px;
+    width: 90%;
+}
+
+.kl {
+    padding-left: 150px;
+    padding-top: 30px;
+}
+.kl h1 {
+    text-align: center;
+    padding-right: 150px;
+    font-size: 35px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.kl p {
+    font-size: 23px;
+    padding-top: 5px;
+    width: 80%;
+    padding-left: 100px;
+}
+.kl h2 {
+    font-size: 30px;
+    text-align: center;
+    padding-right: 150px;
+}
+
+.kl h3 {
+    padding-right: 150px;
+    text-align: center;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.ret {
+    padding-left: 150px;
+
+}
+.r1 img {
+    width: 500px;
+    height: 600px;
+}
+.r2 img {
+    width: 450px;
+    height: 400px;
+    padding-bottom: 15px;
+}
+.r3 img {
+    width: 500px;
+    height: 600px;
+    padding-top: 20px;
+}
+
+.wer {
+    text-align: center;
+    font-size: 35px;
+}
+
+
